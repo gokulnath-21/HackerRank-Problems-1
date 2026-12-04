@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def removeElement(self, nums: list[int], val: int) -> int:\n        i = 0\n        n = len(nums)\n\n        while i < n:\n            if nums[i] == val:\n                nums[i] = nums[n - 1]\n                n -= 1\n            else:\n                i += 1\n\n        return n",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Remove Element",
+  "problemNumber": "27",
+  "submissionDate": "2026-12-04T03:57:07.575Z",
+  "submissionUrl": "https://leetcode.com/problems/remove-element/submissions/2209027098/"
+}
