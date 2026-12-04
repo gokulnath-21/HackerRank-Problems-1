@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def lengthOfLastWord(self, s: str) -> int:\n        length = 0\n        n = len(s)\n        i = n - 1\n\n        while s[i] == ' ':\n            i -= 1\n\n        while i >= 0 and s[i] != ' ':\n            length += 1\n            i -= 1\n\n        return length",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Length of Last Word",
+  "problemNumber": "58",
+  "submissionDate": "2026-12-04T04:07:07.031Z",
+  "submissionUrl": "https://leetcode.com/problems/length-of-last-word/submissions/2209033165/"
+}
