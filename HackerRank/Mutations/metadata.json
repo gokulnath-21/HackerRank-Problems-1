@@ -1,0 +1,9 @@
+{
+  "code": "def mutate_string(string, position, character):\n    return string[:position] + character + string[position+1:]\n\nif __name__ == '__main__':\n    s = input()\n    i, c = input().split()\n    s_new = mutate_string(s, int(i), c)\n    print(s_new)",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Mutations",
+  "submissionDate": "2026-12-06T12:30:49.437Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/python-mutations/problem?isFullScreen=true"
+}
