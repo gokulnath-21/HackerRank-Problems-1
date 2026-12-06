@@ -1,0 +1,9 @@
+{
+  "code": "if __name__ == '__main__':\n    a = int(input())\n    b = int(input())\n    print(a//b, a/b, sep = '\\n')",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Python: Division",
+  "submissionDate": "2026-12-06T12:20:10.295Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/python-division/problem?isFullScreen=true"
+}
