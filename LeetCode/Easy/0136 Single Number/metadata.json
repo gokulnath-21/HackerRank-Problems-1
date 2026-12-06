@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def singleNumber(self, nums: list[int]) -> int:\n           result = 0\n           for x in nums:\n               result ^= x\n           return result",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Single Number",
+  "problemNumber": "136",
+  "submissionDate": "2026-12-06T07:39:20.632Z",
+  "submissionUrl": "https://leetcode.com/problems/single-number/submissions/2210618674/"
+}
