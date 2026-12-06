@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def coinChange(self, coins: list[int], amount: int) -> int:\n        best = [0] + [inf] * amount\n        for x in range(1, amount + 1):\n            for c in coins:\n                if  c <= x:\n                    best[x] = min(best[x], best[x - c] + 1)\n        return best[amount] if best[amount] < inf else -1",
+  "difficulty": "Medium",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Coin Change",
+  "problemNumber": "322",
+  "submissionDate": "2026-12-06T11:27:39.517Z",
+  "submissionUrl": "https://leetcode.com/problems/coin-change/submissions/2210726811/"
+}
