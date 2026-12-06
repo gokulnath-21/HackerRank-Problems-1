@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def maxProfit(self, prices: list[int]) -> int:\n        low, best = float('inf'), 0\n        for x in prices:\n            best = max(best, x-low)\n            low = min(low, x)\n        return best",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Best Time to Buy and Sell Stock",
+  "problemNumber": "121",
+  "submissionDate": "2026-12-06T08:34:54.336Z",
+  "submissionUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/submissions/2210645223/"
+}
