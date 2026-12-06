@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def isValid(self, s: str) -> bool:\n        stack = []\n        pairs = { \")\": \"(\", \"]\" : \"[\", \"}\" : \"{\"}\n        for x in s:\n            if x in pairs:\n                if not stack or stack[-1] != pairs[x]:\n                    return False\n                stack.pop()\n            else:\n                stack.append(x)\n        return not stack\n\n        ",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Valid Parentheses",
+  "problemNumber": "20",
+  "submissionDate": "2026-12-06T09:21:34.509Z",
+  "submissionUrl": "https://leetcode.com/problems/valid-parentheses/submissions/2210666715/"
+}
