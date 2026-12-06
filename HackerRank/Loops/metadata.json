@@ -1,0 +1,9 @@
+{
+  "code": "if __name__ == '__main__':\n    n = int(input())\n    for i in range(n):\n        print(i * i)",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Loops",
+  "submissionDate": "2026-12-06T12:16:42.117Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/python-loops/problem?isFullScreen=true"
+}
