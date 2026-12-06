@@ -1,10 +1,10 @@
 {
-  "code": "class Solution:\n    def twoSum(self, nums: List[int], target: int) -> List[int]:\n        num_dict = {}\n\n        for i, num in enumerate(nums):\n            complement = target - num\n\n            if complement in num_dict:\n                return [num_dict[complement], i]\n\n            num_dict[num] = i\n\n        return []\n",
+  "code": "class Solution:\n    def twoSum(self, nums: List[int], target: int) -> List[int]:\n        seen = {}\n        for i, num in enumerate(nums):\n            comp = target - num\n            if comp in seen:\n                return [seen[comp], i]\n            seen[num] = i\n        return []\n",
   "difficulty": "Easy",
   "language": "python3",
   "platform": "LeetCode",
   "problemName": "Two Sum",
   "problemNumber": "1",
-  "submissionDate": "2026-12-04T03:25:18.687Z",
-  "submissionUrl": "https://leetcode.com/problems/two-sum/submissions/2209012295/"
+  "submissionDate": "2026-12-06T09:52:24.787Z",
+  "submissionUrl": "https://leetcode.com/problems/two-sum/submissions/2210681330/"
 }
