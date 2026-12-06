@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def evalRPN(self, tokens: list[str]) -> int:\n        stack = []\n        for t in tokens:\n            if t in \"+-*/\":\n                b = stack.pop()\n                a = stack.pop()\n                if t == \"+\":\n                    stack.append(a + b)\n                elif t == \"-\":\n                    stack.append(a - b)\n                elif t == \"*\":\n                    stack.append(a * b)\n                else:\n                    stack.append(int(a / b))\n            else:\n                stack.append(int(t))\n        return stack[0]",
+  "difficulty": "Medium",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Evaluate Reverse Polish Notation",
+  "problemNumber": "150",
+  "submissionDate": "2026-12-06T09:44:18.143Z",
+  "submissionUrl": "https://leetcode.com/problems/evaluate-reverse-polish-notation/submissions/2210677401/"
+}
