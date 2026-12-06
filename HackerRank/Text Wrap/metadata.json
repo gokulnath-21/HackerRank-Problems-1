@@ -1,0 +1,9 @@
+{
+  "code": "import textwrap\n\ndef wrap(string, max_width):\n    return textwrap.fill(string, max_width)\n\nif __name__ == '__main__':\n    string, max_width = input(), int(input())\n    result = wrap(string, max_width)\n    print(result)",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Text Wrap",
+  "submissionDate": "2026-12-06T12:41:18.597Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/text-wrap/problem?isFullScreen=true"
+}
