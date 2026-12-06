@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def rob(self, nums: list[int]) -> int:\n        prev, cur = 0, 0\n        for x in nums:\n            prev, cur = cur, max(cur, prev + x)\n        return cur",
+  "difficulty": "Medium",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "House Robber",
+  "problemNumber": "198",
+  "submissionDate": "2026-12-06T10:06:58.947Z",
+  "submissionUrl": "https://leetcode.com/problems/house-robber/submissions/2210688140/"
+}
