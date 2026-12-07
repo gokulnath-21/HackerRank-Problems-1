@@ -1,0 +1,9 @@
+{
+  "code": "# Enter your code here. Read input from STDIN. Print output to STDOUT \nM = int(input())\na = set(map(int,input().split()))\n\nN = int(input())\nb = set(map(int,input().split()))\n\nsymmetric_dif = sorted(a.symmetric_difference(b))\n\nfor num in symmetric_dif:\n    print(num)",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Symmetric Difference",
+  "submissionDate": "2026-12-07T05:13:11.477Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/symmetric-difference/problem?isFullScreen=true"
+}
