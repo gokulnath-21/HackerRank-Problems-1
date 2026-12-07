@@ -1,0 +1,9 @@
+{
+  "code": "def average(array):\n    # your code goes here\n    s = set(array)\n    l = len(s) \n    s = sum(s)\n    return round(s/l, 3)\n\nif __name__ == '__main__':\n    n = int(input())\n    arr = list(map(int, input().split()))\n    result = average(arr)\n    print(result)",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Introduction to Sets",
+  "submissionDate": "2026-12-07T04:35:09.592Z",
+  "submissionUrl": "https://www.hackerrank.com/domains/python?filters%5Bstatus%5D%5B%5D=unsolved&badge_type=python"
+}
