@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def numIslands(self, grid: List[List[str]]) -> int:\n        rows, cols = len(grid), len(grid[0])\n        def sink(r,c):\n            if r < 0 or r >= rows or c < 0 or c >= cols:\n                return\n            if grid[r][c] != \"1\":\n                return\n            grid[r][c] = \"0\"\n            sink(r+1, c); sink(r-1, c)\n            sink(r, c+1); sink(r, c-1)\n        count = 0\n        for r in range(rows):\n            for c in range(cols):\n                if grid[r][c] == \"1\":\n                    count += 1\n                    sink(r, c)\n        return count",
+  "difficulty": "Medium",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Number of Islands",
+  "problemNumber": "200",
+  "submissionDate": "2026-12-07T04:28:25.211Z",
+  "submissionUrl": "https://leetcode.com/problems/number-of-islands/submissions/2211174343/"
+}
