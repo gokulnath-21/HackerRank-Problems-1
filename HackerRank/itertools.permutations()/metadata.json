@@ -1,0 +1,9 @@
+{
+  "code": "# Enter your code here. Read input from STDIN. Print output to STDOUT\nfrom itertools import permutations\n\ns, n = input().split()\nfor i in list(permutations(sorted(s), int(n))):\n    print(''.join(i), end='\\n')",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "itertools.permutations()",
+  "submissionDate": "2026-12-08T08:40:12.627Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/itertools-permutations/problem?isFullScreen=true"
+}
