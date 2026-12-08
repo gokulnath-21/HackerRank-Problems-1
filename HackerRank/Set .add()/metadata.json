@@ -1,0 +1,9 @@
+{
+  "code": "n = int(input())\nstamps = set()\n\nfor _ in range(n):\n    country = input()\n    stamps.add(country)\n\nprint(len(stamps))",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Set .add()",
+  "submissionDate": "2026-12-08T08:33:32.994Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/py-set-add/problem?isFullScreen=true"
+}
