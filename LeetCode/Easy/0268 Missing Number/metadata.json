@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def missingNumber(self, nums: list[int]) -> int:\n        n = len(nums)\n        total = n * (n + 1) // 2\n        for x in nums:\n            total -= x\n        return total",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Missing Number",
+  "problemNumber": "268",
+  "submissionDate": "2026-12-08T07:57:32.655Z",
+  "submissionUrl": "https://leetcode.com/problems/missing-number/submissions/2212141425/"
+}
